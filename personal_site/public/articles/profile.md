@@ -1,20 +1,20 @@
 ## Introduction
 
-*[30<sup>th</sup> May 2026]*
+*[5<sup>th</sup> December 2026]*
 
 Hi, my name is Peter Bellaby, as you might have already seen on the landing page's faux-terminal.
 
-I'm an Internal App C# dev for [https://plumbworld.co.uk]
+I'm an Internal App C# dev for [https://plumbworld.co.uk].
 
-I was the C# ASP.NET Web Developer & Technical Director of Downey Designs bespoke jewellery makers in the Jewellery Quarter in Birmingham.
+I was the C# ASP.NET Web Developer of Downey Designs bespoke jewellery makers in the Jewellery Quarter in Birmingham.
 
 Before then, I was a trainer at Sparta Global, where I trained cohorts of fresh-faces, most of whom have only a smidgen of programming experience, to become industry-standard developers and automation testers using C#.NET, Entity Framework as an ORD with SqlServer, and Selinum & NUnit with SpecFlow for automated unit and integration tests. The goal of the course was to get students to become effective on-site team members after only 2 months of intense training.
 
 This personal site is proof of my full stack development capability - a Vue front end, Markdown content, with a node api backend and a mix of JSON and SQLite as my data layer. The first iteration of this site was the culmination of my self-study (I was fully self-taught).
 
-In my live I've also been an English Foreign Language teacher - for 6 years living and working in Spain, Slovakia, the UK, Sweden and Japan. I am a fluent speaker of Japanese - having worked as a translator (and being married to a Japanese national). I'm also a conversational Swedish speaker, and dabbler in many other various languages and linguistics.
+In my live I've also been an English Foreign Language teacher - for 6 years living and working in Spain, Slovakia, the UK, Sweden and Japan. I am a fluent speaker of Japanese - having worked as a translator (and being married to a Japanese national). I'm also a conversational Swedish speaker, and dabbler in many other various languages and linguistics. I have a soft spot for the written word, history of writing, and inventing better ways to spell English ([co-hum](/transissional))
 
-Personally, I'm a happily married man to a lovely wife with a young son of 1. I'm a world traveller (places I've been in highlighted red on the globe there) and a massive TTRPG geek (Shadow of the Demon Lord being my current heroic-fantasy go-to).
+Personally, I'm a happily married man to a lovely wife with a young son of 2. I'm a world traveller (places I've been in highlighted red on the globe there) and a massive TTRPG geek (Shadow of the Demon Lord being my current heroic-fantasy go-to).
 
 As you can probably see in my picture, I'm also a corgi owner and all-around dog-person!
 

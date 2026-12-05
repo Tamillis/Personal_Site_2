@@ -13,7 +13,7 @@ Over the years I've dabbled in various programming languages and environments. F
 
 These days my language of professional capability is C#, particularly in the world of .NET (framework & Core) using ASP, where I would train others from near-zero up to business level. In addition to C#, I have managed to drag myself to a level of familiarity with JavaScript (including React, but primarily with Vue3 which this site is built in), as well as PHP. 
 
-As for my level of HTML and CSS ability, judge that for yourself by this very site!
+As for my level of webdev ability, judge that for yourself by this very site!
 
 Below you will find iframes of some sketches written in the handy library of P5JS, as they're easy to demo and its the library I really learned JavaScript with, and relearned programming, in after coming back to it during my long hiatus as a teacher. I’m afraid my old PyGame ventures in python2 from 16 year old me are lost to the void. Thankfully, haha.
 
@@ -37,48 +37,15 @@ I also use this site to display my graphics programming, as can be seen by the h
 
 Check out the source code for this site [here](https://github.com/Tamillis/Personal_Site_2).
 
-### Restful API - the ***PHP*** /api endpoints of this site
-For my main personal project on this site, the PEDD game, its character creator and the management of the game, I use a handful of api endpoints to perform CRUD operations on the set of JSON files that I use as my data store (both because this project is not enough to warrent a SQL database, and I just didn't need one).
+### Restful API - the **Niode** based API server running on my VPS
 
-The API is written now also as a demonstrator, following RESTful principles and general good coding practices, as well as proficiency in PHP
-
-See the code here: [Personal Site 2 API](https://github.com/Tamillis/Personal_Site_2/tree/main/personal_site/api)
-
-A snippet of it looks like this:
-
-```php
-switch ($controller) {
-    case 'powers':
-        log_msg("Serving powers.");
-
-        $powersController = new PowersController();
-        switch ($action) {
-            case 'index':
-                $powersController->index($param);
-                break;
-            default:
-                log_err("Invalid action $action", 404);
-                API::respond(["error" => "Invalid action $action"], 400);
-                break;
-        }
-```
-
-This includes an admin page that is locked behind a login system, but see a screenshot of it here:
-![Personal Site 2 Admin Page](../pedd/admin-view.png)
+TODO - this section replaces the old PHP api I used. The new one isn't ready yet, but I'll get around to updating this sometime.
 
 ### MyTools - ***Vanilla JS*** Expertise
 
 This repository hosts my own custom JavaScript framework, as well as a number of smaller projects I've used professionally. It primarily demonstrates my fluency in vanilla javascript (among the various fun scripts you see running on this site), but also my ability to tackle and produce complex tools that I actually use on a daily basis.
 
-`Tablemaker.js` is the most important of these tools (the above mentioned framework), which is designed to easily and quickly take tabular JSON data that can look like this:
-
-```js
-TODO: tabular json data
-```
-
-And produce nice, easy-to-use tables that look like this:
-
-<div id="tablemaker-demo-table-container">TODO: the tablemaker demo</div>
+`Tablemaker.js` is the most important of these tools (the above mentioned framework), which is designed to easily and quickly take tabular JSON data and produce nice, easy-to-use tables.
 
 Find MyTools [Here](https://github.com/Tamillis/MyTools) and the Tablemaker (with many more examples and explained functionality) README specifically [Here](https://github.com/Tamillis/MyTools/blob/main/TableMaker/README.md).
 
@@ -98,33 +65,15 @@ Greater detail, more screenshots, and an in-depth walkthrough of the process of 
 
 Find it [Here](https://github.com/Tamillis/PostIt)
 
+### My own CI/CD system
+
+Based on my VPS host, github and github actions, I have a custom user opened to github actions that able to SSH onto the server and execute a deployment script, pulling down and deploying the site on push automatically.
+
+See `deploy.sh`.
+
 ### My own Content Management System - ***Python*** and ***MD*** based
 This very article, as well as every other you see here on the site, is written in markdown and later embedded in the vue pages via a `Marked.js` call.
 
-The `/PEDD/Mewiki` pages are that taken to another level, using my modest python abilities to generate the necessary routes and pages dynmaically from all the folders and MD files stored in my wiki source:
-
-```python
-import os
-import json
-
-def path_to_dict(path):
-    name = 'Wiki' if os.path.basename(path) == '' else os.path.basename(path)
-    d = {}
-    d['name'] = name
-    d['path'] = path
-    if os.path.isdir(path):
-        d['type'] = 'dir'
-        d['contents'] = [path_to_dict(path+'/'+content) for content in os.listdir(path)]
-    else:
-        d['type'] = 'file'
-    return d
-
-route_map = path_to_dict("./src/assets/wiki")
-print(json.dumps(route_map, indent=4))
-
-f = open("./src/assets/wikiroutes.json", "w")
-f.write(json.dumps(route_map, indent=4))
-f.close()
-```
+The `/PEDD/Mewiki` pages are that taken to another level, using my modest python abilities to generate the necessary routes and pages dynmaically from all the folders and MD files stored in my wiki source. See `build-mewiki-routes.py`.
 
 It's simple and rough-and-ready, but entirely customisable and suited to my needs for this project.

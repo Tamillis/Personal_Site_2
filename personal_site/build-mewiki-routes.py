@@ -18,7 +18,6 @@ def path_to_dict(path):
     return d
 
 route_map = path_to_dict("./public/mewiki")
-print(json.dumps(route_map, indent=4))
 
 f = open("./src/assets/wikiroutes.json", "w")
 f.write(json.dumps(route_map, indent=4))

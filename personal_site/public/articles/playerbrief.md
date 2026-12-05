@@ -1,13 +1,13 @@
 ## Introduction
 > "If anything, a game is a demonstration that even if you know all the rules, you'll never know who'll win and lose for certain, or even what directions you'll take and of course, not a clue as to what state you'll end up in.”
-> 
+>
 > \- Torhez 'Tormaline' Zoghett, dwarven philospher of the Djalkhoz Family in Yontervaland, while smoking an exceedingly long pipe.
 
-I run D&D or other TTRPG pretty much everywhere I go, as it's one of my favourite and deepest passions. A table-top roleplaying game is unlike anything else, a piece of live theatre, a boardgame, and creative co-operative story telling all in one. I never can find the words to describe it properly.
+I run D&D, Shadow of the Demon Lord and other TTRPGs pretty much everywhere I go, as it's one of my favourite and deepest passions. A table-top roleplaying game is unlike anything else, a piece of live theatre, a boardgame, and creative co-operative story telling all in one. I never can find the words to describe it properly. And I've always had a soft-spot for sword & sorcery fantasy.
 
-I've been running it for over 15 (!) years since I was 16, and although these days I'm more fond of other systems like Shadows of the Demon Lord, D&D 5e (2014 edition for now as I've yet to buy the 2024 books and to be honest I doubt I ever will) is a strong go-to. Generally, I still love and enjoy heroic fantasy.
+I've been running games in every country and workplace I've been in. My grandest of world building projects, [parts visible on this site](/mewiki), is my go to setting for these sorts of games, and itself was built around the assumed setting that D&D functions around - with some twists on the old formula, of course.
 
-My grandest of world building projects, [also visible on this site](/mewiki), is my go to setting for these sorts of games, and itself was built around the assumed setting that D&D functions around - with some twists on the old formula, of course.
+Over the years I've tried my hand at building TTRPGs of my own, from my first ill-fated heartbreaker to the lastest (which you can see [here](/trinitas), or "Trinitas" on the sidebar).
 
 For players in my D&D games, this page is a starting point of any campaign for them to dig into the slight changes I often use, and for any visitors I hope it can give you ideas and perhaps even introduce you to some new and exciting content. While I use the base game mostly as is, I have this following collection of homebrew that I have curated from the internet or on occasion come up with myself.
 
